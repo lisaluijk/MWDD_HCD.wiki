@@ -62,7 +62,7 @@ Voor ik begon met ontwerpen heb ik mij verdiept in de ervaringen van dove en sle
 - Ondertiteling werkt alleen goed als de kwaliteit hoog is, al is beperkte ondertiteling beter dan geen ondertiteling.
 - Humor en intonatie zijn lastig volledig tekstueel over te brengen.
 - Captions kunnen onbedoeld spoilers bevatten, wat de kijkervaring kan verstoren.
-- Voorkeuren verschillen per persoon: iemand gaf bijvoorbeeld aan jumpscares juist liever te vermijden.
+- Voorkeuren verschillen per persoon: iemand gaf bijvoorbeeld aan jumpscares juist liever te vermijden en daarom blij te zijn met de spoilers in de captons.
 - Hardcoded captions zijn minder prettig; instellingen om ondertiteling aan te passen zijn daarom waardevol.
 - Zonder geluid is het lastig om dialoog, achtergrondgeluid en andere auditieve lagen van elkaar te onderscheiden.
 - In horror is audio vaak bepalend voor de spanningsopbouw. Zonder geluid kwam het omslagpunt in de trailers minder duidelijk over.
@@ -173,13 +173,10 @@ Mijn focus ligt voorlopig op twee elementen:
 
 Ik begin met het visualiseren van achtergrondmuziek en onderzoek later of stemvolume kan worden toegevoegd.
 
-#### Feedback en technische richting
+#### Feedbackgesprek 
 - Door de beperkte tijd is een grote iteratie niet realistisch. De focus moet liggen op een haalbare, werkende uitwerking.
 - Voor hoge tonen kan ik een class toevoegen en verwijderen op basis van de audioanalyse.
 - Een andere optie is om opgevangen waarden in CSS custom properties te plaatsen, zodat CSS deze kan gebruiken voor visuele effecten.
-
-#### Gebruikte bronnen
-- Nog aan te vullen.
 
 #### Wat heb ik geleerd?
 - Het is belangrijk om alleen context toe te voegen die de gebruiker daadwerkelijk mist.
@@ -236,7 +233,7 @@ De gebruikerstest gaf mij concretere richting. Mijn eerste concept was breed en 
 
 ---
 
-### Werkdag zonder vastgelegde datum | Video, lagen en ondertiteling
+### Vrijdag 17 april
 
 #### Wat heb ik gedaan?
 - **09:30** — Uitleg van Vasilis over Exclusive Design Principles.
@@ -269,31 +266,12 @@ De gebruikerstest gaf mij concretere richting. Mijn eerste concept was breed en 
 - Met `CanvasRenderingContext2D.createLinearGradient()` kan ik een lineair kleurverloop maken in het canvas.
 - Kleur kan worden gebruikt om de audio-visuele feedback te versterken, mits deze subtiel genoeg blijft en niet afleidt van de video of captions.
 
-#### Wat ga ik de volgende keer doen?
-- Het kleurverloop testen binnen de volledige video-ervaring.
-- Beoordelen of de visualisatie voldoende context geeft zonder de gebruiker te overprikkelen.
-
 </details>
 
 ## Weekly check-out | Week 1
-
-### Leerdoel 1 – CSS-animaties en micro-animaties
-Ik heb in deze week de eerste richting bepaald voor visuele feedback die audio-informatie kan ondersteunen. Mijn concept verschoof van brede, opvallende effecten naar een minimalistische visualisatie die de kijkervaring versterkt. De komende periode wil ik dit verder concretiseren in subtiele CSS-animaties en canvas-effecten.
-
-### Leerdoel 2 – Tooling, code-architectuur en efficiëntie
-Ik heb aan het begin van het project de repository, README en planning opgezet. Later ben ik mij gaan verdiepen in audioanalyse met de Web Audio API. Bij het debuggen en opnieuw doornemen van de code heb ik gewerkt aan beter begrip van de technische opbouw. Ik wil de code verder structureren, zodat audioanalyse, video, canvas en captions overzichtelijk van elkaar gescheiden blijven.
-
-### Leerdoel 3 – Itereren binnen het ontwerpproces
-De gebruikerstest met Darice heeft mijn eerste concept bijgestuurd. In plaats van veel verschillende effecten tegelijk te willen toevoegen, focus ik nu op een kleiner en haalbaarder onderdeel: het visualiseren van achtergrondmuziek en mogelijk stemvolume. Dit helpt mij om minder lang in een eerste idee te blijven hangen en sneller keuzes te maken op basis van feedback.
 
 ### Feedback uit het voortgangsgesprek
 - De beschikbare tijd vraagt om een haalbare scope; een grote iteratie is niet realistisch.
 - Voor het visualiseren van hoge tonen kan ik classes gebruiken die vooraf in CSS zijn gedefinieerd.
 - Als alternatief kan ik audiowaarden opslaan in CSS custom properties en deze gebruiken voor visuele effecten.
 
-### Wat wil ik de volgende week doen?
-- De audioanalyse verder koppelen aan het videoprototype.
-- De visualisatie van achtergrondmuziek verfijnen met kleur, beweging en contrast.
-- Onderzoeken of stemvolume op een begrijpelijke, minimalistische manier kan worden toegevoegd.
-- Controleren of de visualisatie voldoende context biedt zonder captions, video of lichaamstaal te verstoren.
-- De code en documentatie verder opschonen en structureren.
